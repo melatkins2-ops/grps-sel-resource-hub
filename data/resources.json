@@ -1,0 +1,644 @@
+[
+ {
+  "name": "GRPS Mental Health Resources for Scholars & Families",
+  "need": [
+   "Get Help Now",
+   "Support a Family",
+   "Manage Emotions"
+  ],
+  "aud": [
+   "Family/Caregiver",
+   "Scholar"
+  ],
+  "type": "GRPS guide",
+  "desc": "Calming and coping resources for scholars and families, and how to reach GRPS school-based mental health services.",
+  "url": "https://grps.org/departments/school-based-mental-health-services/mental-health-resources/",
+  "source": "GRPS"
+ },
+ {
+  "name": "Community-Building Questions for Scholars",
+  "need": [
+   "Build Relationships",
+   "Build Belonging"
+  ],
+  "aud": [
+   "Educator",
+   "Student Support Staff"
+  ],
+  "type": "Class activity",
+  "desc": "Conversation prompts that help scholars get to know each other and feel known.",
+  "url": "https://grps-cdn.fxbrt.com/downloads/social_emotional_learning/community_building_questions_for_scholars.pdf",
+  "source": "GRPS"
+ },
+ {
+  "name": "GRPS Family and Community Engagement",
+  "need": [
+   "Support a Family"
+  ],
+  "aud": [
+   "Family/Caregiver",
+   "Student Support Staff"
+  ],
+  "type": "GRPS department",
+  "desc": "The GRPS Family and Community Engagement team: programs, events and how to connect.",
+  "url": "https://grps.org/departments/face/",
+  "source": "GRPS"
+ },
+ {
+  "name": "GRPS Grounding Technique Cards",
+  "need": [
+   "Manage Emotions"
+  ],
+  "aud": [
+   "Educator",
+   "Student Support Staff",
+   "Family/Caregiver",
+   "Scholar"
+  ],
+  "type": "Printable cards",
+  "desc": "Simple grounding strategies scholars can use on their own or with an adult to calm their body and refocus.",
+  "url": "https://grps-cdn.fxbrt.com/downloads/social_emotional_learning/grounding_technique_cards.pdf",
+  "source": "GRPS"
+ },
+ {
+  "name": "GRPS SEL Curriculum Information",
+  "need": [
+   "Teach SEL"
+  ],
+  "aud": [
+   "Educator",
+   "School Leader"
+  ],
+  "type": "Curriculum",
+  "desc": "An overview of the SEL curriculum GRPS uses. Check with the SEL department for this year’s details.",
+  "url": "https://grps.org/departments/sel/sel-curriculum/",
+  "source": "GRPS"
+ },
+ {
+  "name": "GRPS SEL Resources Library",
+  "need": [
+   "Teach SEL",
+   "Manage Emotions",
+   "Support Behavior"
+  ],
+  "aud": [
+   "Educator",
+   "Student Support Staff",
+   "Family/Caregiver"
+  ],
+  "type": "GRPS collection",
+  "desc": "The district’s SEL page with lessons, activities and calming tools to browse.",
+  "url": "https://grps.org/departments/sel/sel-resources/",
+  "source": "GRPS"
+ },
+ {
+  "name": "GRPS Strive for Less Than 5 Playbook (March 2026)",
+  "need": [
+   "Support Attendance"
+  ],
+  "aud": [
+   "School Leader",
+   "Educator",
+   "Student Support Staff"
+  ],
+  "type": "Playbook",
+  "desc": "The district’s current attendance playbook: shared language, prevention routines, and what schools do at each tier.",
+  "url": "https://drive.google.com/file/d/1deR55tG7ApGoBtDkyhztVtG_q7aAwM3d/view?usp=drivesdk",
+  "source": "GRPS"
+ },
+ {
+  "name": "988 Suicide & Crisis Lifeline",
+  "need": [
+   "Get Help Now",
+   "Support a Family"
+  ],
+  "aud": [
+   "Scholar",
+   "Family/Caregiver",
+   "Educator",
+   "Student Support Staff"
+  ],
+  "type": "Call or text · 24/7",
+  "desc": "Call or text 988 any time for free, confidential support in a crisis. Spanish is available.",
+  "url": "https://988lifeline.org/",
+  "source": "988 Lifeline"
+ },
+ {
+  "name": "Crisis Text Line",
+  "need": [
+   "Get Help Now",
+   "Manage Emotions"
+  ],
+  "aud": [
+   "Scholar",
+   "Family/Caregiver",
+   "Educator",
+   "Student Support Staff"
+  ],
+  "type": "Text · 24/7",
+  "desc": "Text HOME to 741741 to reach a trained crisis counselor. Free and confidential.",
+  "url": "https://www.crisistextline.org/",
+  "source": "Crisis Text Line"
+ },
+ {
+  "name": "Network180 Access Center",
+  "need": [
+   "Get Help Now",
+   "Support a Family"
+  ],
+  "aud": [
+   "Family/Caregiver",
+   "Scholar",
+   "Educator",
+   "Student Support Staff",
+   "School Leader"
+  ],
+  "type": "Phone · 24/7",
+  "desc": "Kent County community mental health. Call 616-336-3909 any time, including holidays, for crisis help or to start services.",
+  "url": "https://www.network180.org/en/",
+  "source": "Network180"
+ },
+ {
+  "name": "OK2SAY — Michigan Student Safety",
+  "need": [
+   "Get Help Now"
+  ],
+  "aud": [
+   "Scholar",
+   "Family/Caregiver",
+   "Educator",
+   "Student Support Staff",
+   "School Leader"
+  ],
+  "type": "Text · app · 24/7",
+  "desc": "Confidentially report anything that threatens a student’s safety. Text 652729 or call 855-565-2729.",
+  "url": "https://www.michigan.gov/ok2say",
+  "source": "State of Michigan"
+ },
+ {
+  "name": "AAP — Feeling Overwhelmed with Parenting Demands?",
+  "need": [
+   "Adult SEL"
+  ],
+  "aud": [
+   "Family/Caregiver"
+  ],
+  "type": "Article",
+  "desc": "Practical ways for parents and caregivers to ease stress and recharge.",
+  "url": "https://www.healthychildren.org/English/family-life/family-dynamics/Pages/Feeling-Overwhelmed-with-Parenting-Demands.aspx",
+  "source": "American Academy of Pediatrics"
+ },
+ {
+  "name": "AAP — When Things Aren’t Perfect",
+  "need": [
+   "Adult SEL",
+   "Manage Emotions"
+  ],
+  "aud": [
+   "Family/Caregiver"
+  ],
+  "type": "Article",
+  "desc": "How caregivers can take care of themselves and model coping when life gets hard.",
+  "url": "https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/When-Things-Arent-Perfect-Caring-for-Yourself-Your-Children.aspx",
+  "source": "American Academy of Pediatrics"
+ },
+ {
+  "name": "Ask Me About…",
+  "need": [
+   "Build Relationships",
+   "Build Belonging"
+  ],
+  "aud": [
+   "Educator",
+   "Student Support Staff"
+  ],
+  "type": "10-min activity",
+  "desc": "Each person shares three topics they’re happy to talk about. Great for older scholars and adult teams.",
+  "url": "https://signaturepractices.casel.org/ask-me-about/",
+  "source": "CASEL"
+ },
+ {
+  "name": "Attendance Works — Attendance Playbook",
+  "need": [
+   "Support Attendance"
+  ],
+  "aud": [
+   "School Leader",
+   "Student Support Staff"
+  ],
+  "type": "Strategy guide",
+  "desc": "Proven attendance strategies, organized by what the barrier is.",
+  "url": "https://www.attendanceworks.org/resources/attendance-playbook/",
+  "source": "Attendance Works"
+ },
+ {
+  "name": "Attendance Works — Root Causes of Absence",
+  "need": [
+   "Support Attendance"
+  ],
+  "aud": [
+   "School Leader",
+   "Student Support Staff"
+  ],
+  "type": "Team guide",
+  "desc": "How to look past the absences to the barriers behind them, and match supports to each tier.",
+  "url": "https://www.attendanceworks.org/chronic-absence/addressing-chronic-absence/3-tiers-of-intervention/root-causes/",
+  "source": "Attendance Works"
+ },
+ {
+  "name": "Attendance Works — Root Causes Worksheet",
+  "need": [
+   "Support Attendance"
+  ],
+  "aud": [
+   "Student Support Staff"
+  ],
+  "type": "Worksheet",
+  "desc": "A one-page tool for teams to work out what is keeping a scholar from school.",
+  "url": "https://www.attendanceworks.org/wp-content/uploads/2019/06/Root-Causes-Worksheet-9-8-25-v2.pdf",
+  "source": "Attendance Works"
+ },
+ {
+  "name": "Attendance Works — Success Mentors",
+  "need": [
+   "Support Attendance",
+   "Build Relationships"
+  ],
+  "aud": [
+   "School Leader",
+   "Student Support Staff"
+  ],
+  "type": "Toolkit",
+  "desc": "How to set up mentors who check in with scholars and help them show up.",
+  "url": "https://www.attendanceworks.org/resources/toolkits/mentoring-elementary-success-mentors/",
+  "source": "Attendance Works"
+ },
+ {
+  "name": "Attendance Works — Teaching Attendance 2.0",
+  "need": [
+   "Support a Family",
+   "Support Attendance"
+  ],
+  "aud": [
+   "Educator"
+  ],
+  "type": "Toolkit",
+  "desc": "Ready-to-use materials for talking with families about attendance and connecting them to early help.",
+  "url": "https://www.attendanceworks.org/resources/toolkits/teaching-attendance-2-0/",
+  "source": "Attendance Works"
+ },
+ {
+  "name": "CASEL Schoolwide SEL Guide",
+  "need": [
+   "Build Belonging",
+   "Teach SEL",
+   "Adult SEL",
+   "Support Behavior"
+  ],
+  "aud": [
+   "School Leader"
+  ],
+  "type": "Leader guide",
+  "desc": "Step-by-step help for school teams building SEL into how the whole school works.",
+  "url": "https://schoolguide.casel.org/",
+  "source": "CASEL"
+ },
+ {
+  "name": "CASEL SEL Framework",
+  "need": [
+   "Teach SEL",
+   "Adult SEL"
+  ],
+  "aud": [
+   "School Leader",
+   "Educator",
+   "Student Support Staff"
+  ],
+  "type": "Framework",
+  "desc": "The five SEL competencies and the settings where scholars learn them.",
+  "url": "https://casel.org/what-is-sel/",
+  "source": "CASEL"
+ },
+ {
+  "name": "CASEL Three Signature Practices",
+  "need": [
+   "Build Relationships",
+   "Build Belonging",
+   "Teach SEL",
+   "Adult SEL"
+  ],
+  "aud": [
+   "Educator",
+   "Student Support Staff",
+   "School Leader"
+  ],
+  "type": "Daily routine",
+  "desc": "Start with a welcome, keep scholars engaged, and close with optimism. Works for classes and staff meetings.",
+  "url": "https://signaturepractices.casel.org/practices/",
+  "source": "CASEL"
+ },
+ {
+  "name": "CASEL — Restorative Practices and SEL Alignment",
+  "need": [
+   "Resolve Conflict"
+  ],
+  "aud": [
+   "School Leader"
+  ],
+  "type": "Leader guide",
+  "desc": "How restorative practices and SEL fit together. Formal circles need trained facilitators.",
+  "url": "https://schoolguide.casel.org/resource/restorative-practices-and-sel-alignment/",
+  "source": "CASEL"
+ },
+ {
+  "name": "CASEL — SEL Starts at Home",
+  "need": [
+   "Adult SEL",
+   "Teach SEL",
+   "Build Relationships"
+  ],
+  "aud": [
+   "Family/Caregiver"
+  ],
+  "type": "Article",
+  "desc": "How the SEL skills families use every day, like empathy and good decisions, help children grow.",
+  "url": "https://casel.org/blog/social-and-emotional-learning-starts-at-home-and-doesnt-end-there/",
+  "source": "CASEL"
+ },
+ {
+  "name": "CDC — Managing Stress",
+  "need": [
+   "Adult SEL",
+   "Manage Emotions"
+  ],
+  "aud": [
+   "Family/Caregiver",
+   "Educator",
+   "Student Support Staff",
+   "School Leader"
+  ],
+  "type": "Article",
+  "desc": "Simple ways to cope with stress: breathing, breaks, moving your body and connecting with people.",
+  "url": "https://www.cdc.gov/mental-health/living-with/",
+  "source": "CDC"
+ },
+ {
+  "name": "Center on PBIS — Resource Center",
+  "need": [
+   "Support Behavior"
+  ],
+  "aud": [
+   "Educator",
+   "Student Support Staff"
+  ],
+  "type": "Resource center",
+  "desc": "The national PBIS library of classroom tools, practice guides and videos.",
+  "url": "https://www.pbis.org/",
+  "source": "Center on PBIS"
+ },
+ {
+  "name": "Center on PBIS — Schoolwide PBIS",
+  "need": [
+   "Support Behavior",
+   "Build Belonging"
+  ],
+  "aud": [
+   "School Leader",
+   "Student Support Staff"
+  ],
+  "type": "Leader guide",
+  "desc": "How to set up schoolwide PBIS: shared expectations, recognition and data-based decisions.",
+  "url": "https://www.pbis.org/topics/school-wide",
+  "source": "Center on PBIS"
+ },
+ {
+  "name": "Color Chips Check-In",
+  "need": [
+   "Manage Emotions",
+   "Build Belonging"
+  ],
+  "aud": [
+   "Educator",
+   "Student Support Staff"
+  ],
+  "type": "5-min check-in",
+  "desc": "Scholars pick a color to show how they’re feeling, so you know who may need a check-in.",
+  "url": "https://signaturepractices.casel.org/color-chips/",
+  "source": "CASEL"
+ },
+ {
+  "name": "Findhelp — Local Support Search",
+  "need": [
+   "Support a Family",
+   "Support Attendance"
+  ],
+  "aud": [
+   "Family/Caregiver",
+   "Student Support Staff"
+  ],
+  "type": "Search",
+  "desc": "Type in a ZIP code to find free or low-cost help nearby: food, housing, health care and more.",
+  "url": "https://www.findhelp.org/",
+  "source": "Findhelp"
+ },
+ {
+  "name": "Four Corners",
+  "need": [
+   "Build Belonging",
+   "Resolve Conflict",
+   "Teach SEL"
+  ],
+  "aud": [
+   "Educator",
+   "Student Support Staff"
+  ],
+  "type": "Class activity",
+  "desc": "Scholars move to a corner to show their view, then listen to classmates who see it differently.",
+  "url": "https://signaturepractices.casel.org/four-corners/",
+  "source": "CASEL"
+ },
+ {
+  "name": "Greater Good in Education",
+  "need": [
+   "Teach SEL",
+   "Adult SEL",
+   "Build Belonging"
+  ],
+  "aud": [
+   "Educator",
+   "School Leader",
+   "Student Support Staff"
+  ],
+  "type": "Practice library",
+  "desc": "Hundreds of free, research-based practices for scholars and for adult well-being, from UC Berkeley.",
+  "url": "https://ggie.berkeley.edu/",
+  "source": "UC Berkeley"
+ },
+ {
+  "name": "Greeting Frenzy",
+  "need": [
+   "Build Relationships",
+   "Build Belonging"
+  ],
+  "aud": [
+   "Educator",
+   "Student Support Staff"
+  ],
+  "type": "5-min activity",
+  "desc": "A quick round of greetings that gets the whole group connecting. Adapt for comfort and accessibility.",
+  "url": "https://signaturepractices.casel.org/greeting-frenzy/",
+  "source": "CASEL"
+ },
+ {
+  "name": "Helping Kids Through a Friendship Breakup",
+  "need": [
+   "Build Relationships",
+   "Resolve Conflict"
+  ],
+  "aud": [
+   "Family/Caregiver",
+   "Student Support Staff"
+  ],
+  "type": "Article",
+  "desc": "How to help a child or teen through the hurt of losing a friend.",
+  "url": "https://childmind.org/article/how-to-help-kids-through-a-friendship-breakup/",
+  "source": "Child Mind Institute"
+ },
+ {
+  "name": "Michigan 2-1-1",
+  "need": [
+   "Support a Family",
+   "Support Attendance"
+  ],
+  "aud": [
+   "Family/Caregiver",
+   "Student Support Staff",
+   "Educator"
+  ],
+  "type": "Phone · text · search",
+  "desc": "Call 2-1-1 or text your ZIP code to 898211 to find food, housing, utility and other help near you.",
+  "url": "https://mi211.org/",
+  "source": "Michigan 2-1-1"
+ },
+ {
+  "name": "Mix and Mingle",
+  "need": [
+   "Build Relationships",
+   "Build Belonging"
+  ],
+  "aud": [
+   "Educator",
+   "Student Support Staff"
+  ],
+  "type": "10-min activity",
+  "desc": "Scholars move around and share with different partners to practice curiosity and connection.",
+  "url": "https://signaturepractices.casel.org/mix-and-mingle/",
+  "source": "CASEL"
+ },
+ {
+  "name": "Name and Motion",
+  "need": [
+   "Build Relationships",
+   "Build Belonging"
+  ],
+  "aud": [
+   "Educator",
+   "Student Support Staff"
+  ],
+  "type": "5-min activity",
+  "desc": "Each person says their name with a motion, and the group repeats it. A fun way to learn names.",
+  "url": "https://signaturepractices.casel.org/name-and-motion/",
+  "source": "CASEL"
+ },
+ {
+  "name": "PBIS — The Student/Teacher Game",
+  "need": [
+   "Support Behavior"
+  ],
+  "aud": [
+   "Educator"
+  ],
+  "type": "Class game",
+  "desc": "A teacher-led game that recognizes positive behavior and builds a calmer classroom.",
+  "url": "https://www.pbis.org/resource/the-student-teacher-game",
+  "source": "Center on PBIS"
+ },
+ {
+  "name": "Quiz, Quiz, Trade",
+  "need": [
+   "Build Relationships",
+   "Build Belonging"
+  ],
+  "aud": [
+   "Educator",
+   "Student Support Staff"
+  ],
+  "type": "10-min activity",
+  "desc": "Partners ask and answer questions, then trade cards and find a new partner.",
+  "url": "https://signaturepractices.casel.org/quiz-quiz-trade/",
+  "source": "CASEL"
+ },
+ {
+  "name": "SEL with Families and Caregivers",
+  "need": [
+   "Build Relationships",
+   "Build Belonging",
+   "Support a Family",
+   "Teach SEL"
+  ],
+  "aud": [
+   "Family/Caregiver",
+   "School Leader"
+  ],
+  "type": "Guide",
+  "desc": "Ideas for schools to build real partnerships with families around SEL.",
+  "url": "https://casel.org/systemic-implementation/sel-with-families-caregivers/",
+  "source": "CASEL"
+ },
+ {
+  "name": "Sesame Workshop — Emotional Well-Being",
+  "need": [
+   "Manage Emotions",
+   "Teach SEL",
+   "Support a Family"
+  ],
+  "aud": [
+   "Family/Caregiver",
+   "Educator"
+  ],
+  "type": "Videos · printables",
+  "desc": "Short videos and activities that help young children name feelings and calm down. Many in English and Spanish.",
+  "url": "https://sesameworkshop.org/our-work/what-we-do/emotional-wellbeing",
+  "source": "Sesame Workshop"
+ },
+ {
+  "name": "Teaching Kids How to Deal With Conflict",
+  "need": [
+   "Resolve Conflict"
+  ],
+  "aud": [
+   "Family/Caregiver",
+   "Educator",
+   "Student Support Staff"
+  ],
+  "type": "Article",
+  "desc": "Five steps adults can coach: name the feeling, calm down, use \"I\" statements, listen and brainstorm solutions.",
+  "url": "https://childmind.org/article/teaching-kids-how-to-deal-with-conflict/",
+  "source": "Child Mind Institute"
+ },
+ {
+  "name": "What’s the News?",
+  "need": [
+   "Build Relationships",
+   "Build Belonging"
+  ],
+  "aud": [
+   "Educator",
+   "Student Support Staff"
+  ],
+  "type": "5-min check-in",
+  "desc": "Scholars share a bit of personal news with a partner or the group, at whatever level feels comfortable.",
+  "url": "https://signaturepractices.casel.org/whats-the-news/",
+  "source": "CASEL"
+ }
+]

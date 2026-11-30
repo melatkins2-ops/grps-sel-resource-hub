@@ -1,21 +1,52 @@
 # GRPS SEL Resource Hub
 
-Practical social and emotional learning ideas and support for the moments that matter in a scholar's day, for educators, scholars, families, and adults, organized around belonging, regulation, attendance, relationships, and family partnership.
+Practical social and emotional learning ideas and support for the moments that matter in a scholar's day, for GRPS educators, families and scholars.
 
 **Live site:** https://melatkins2-ops.github.io/grps-sel-resource-hub/
 
-## What's here
+## How the site is organized
 
-- `index.html`: the site (Find a Resource, Educators, MTSS, Scholars, Families, Schoolwide SEL, Adult SEL, About)
-- `v19_resource_catalog.csv`: resource catalog
-- `v20_audience_mapping.csv`, `audience_coverage.csv`: which resources serve which audiences
-- `v16_resource_maintenance_register.csv`, `v16_content_owner_handoff.txt`: who maintains what
-- `external_link_audit.csv`, `v18_external_link_inventory.csv`: external link checks
-- `QA_REPORT.md`, `v18_functionality_qa.csv`, `v19_review_notes.txt`, `changes.csv`: QA and change history
+- **Home:** three front doors (Educators & staff, Families & caregivers, Scholars) and a "What's happening right now?" picker. Pick a moment to see one thing to try today and the best resources for it.
+- **Door pages** (`#/educators`, `#/families`, `#/scholars`): a moment picker written for that audience, plus every resource for that audience with need filters and search. The educator page also links to the MTSS team guide and the leader resources.
+- **All resources** (`#/library`): search, filter by need and by who you are. Filters are saved in the link, so a filtered view can be shared.
+- **MTSS team guide** (`#/mtss`): six steps from a concern to a support, with a fictional attendance example and notes saved only in the browser.
+- **About** (`#/about`).
+- A "Need help now?" strip with 988, Network180, Crisis Text Line and OK2SAY appears on every page.
 
-## Good to know
+Old links such as `#mtss`, `#finder`, `#families`, `#adult` and `#schoolwide` still open the right page.
 
-- Recheck external links when updating resources; the link inventories list every outside link.
+## Files
+
+- `index.html`: page shell (header, help strip, footer)
+- `assets/site.css`: all styles
+- `assets/app.js`: pages, moment pickers, library, MTSS guide
+- `data/resources.json`: **the resource list**
+- `assets/grps-logo.png`, `assets/sel-logo.png`, `favicon.png`
+- `archive/`: the previous site (`index-v58.html`) and its catalogs and QA history
+
+## Adding, changing or removing a resource
+
+Edit `data/resources.json`. Each resource looks like this:
+
+```json
+{
+ "name": "GRPS Grounding Technique Cards",
+ "need": ["Manage Emotions"],
+ "aud": ["Educator", "Student Support Staff", "Family/Caregiver", "Scholar"],
+ "type": "Printable cards",
+ "desc": "One plain-language sentence about what it is and why to use it.",
+ "url": "https://…",
+ "source": "GRPS"
+}
+```
+
+- `need` options: Build Belonging, Build Relationships, Manage Emotions, Resolve Conflict, Support Behavior, Support Attendance, Teach SEL, Support a Family, Adult SEL, Get Help Now
+- `aud` options: Educator, School Leader, Student Support Staff, Family/Caregiver, Scholar
+- The moment pickers in `assets/app.js` point to resources by exact `name`. If you rename or remove one, update the matching moment too (the browser console warns if a name is missing).
+
+## Adding real GRPS photos to the three doors
+
+Put three photos in `assets/photos/` and list them in the `PHOTOS` setting near the top of the "Pages" section of `assets/app.js`, for example `educators: 'assets/photos/educators.jpg'`. Until then, each door shows a color panel.
 
 ## Updating the site
 
@@ -23,6 +54,6 @@ Edit the files on a branch and open a pull request. GitHub Pages publishes `main
 
 ## Automated site check
 
-Every pull request and every push to `main` runs **Site check** (`.github/workflows/site-check.yml`). It opens the site in a headless browser at desktop (1366px) and phone (390px) widths and fails if the page throws a JavaScript error, a local file or image is missing, or the page scrolls sideways. See the Actions tab for results.
+Every pull request and every push to `main` runs **Site check** (`.github/workflows/site-check.yml`). It opens the site in a headless browser at desktop (1366px) and phone (390px) widths and fails if the page throws a JavaScript error, a local file or image is missing, or the page scrolls sideways.
 
-Maintained by GRPS Community & Student Affairs.
+Resource list last reviewed November 2026. Maintained by GRPS Community & Student Affairs.
