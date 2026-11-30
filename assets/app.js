@@ -224,12 +224,12 @@
     scholars: '<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg>'
   };
   var PHOTO_CLASS = { educators: 'p-edu', families: 'p-fam', scholars: 'p-sch' };
-  /* To use real GRPS photos, add files to assets/photos/ and list them here, e.g. educators: 'assets/photos/educators.jpg' */
-  var PHOTOS = { educators: '', families: '', scholars: '' };
+  /* Door photos come from the GRPS photo library (1200x600 JPEGs in assets/photos/). Set one to '' to show a color panel instead. */
+  var PHOTOS = { educators: 'assets/photos/educators.jpg', families: 'assets/photos/families.jpg', scholars: 'assets/photos/scholars.jpg' };
 
   function door(key, quickIdx, cta) {
     var d = DOORS[key];
-    var photo = PHOTOS[key] ? ' style="background-image:linear-gradient(180deg,rgba(8,44,78,0) 40%,rgba(8,44,78,.75)),url(' + PHOTOS[key] + ')"' : '';
+    var photo = PHOTOS[key] ? ' style="background-image:linear-gradient(180deg,rgba(8,44,78,0) 45%,rgba(8,44,78,.8)),url(' + PHOTOS[key] + ')"' : '';
     var quick = quickIdx.map(function (i) {
       return '<li><a href="#/' + key + '?m=' + i + '">' + esc(d.moments[i].label) + '<span aria-hidden="true">→</span></a></li>';
     }).join('');

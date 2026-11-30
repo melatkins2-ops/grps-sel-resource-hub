@@ -22,6 +22,7 @@ Old links such as `#mtss`, `#finder`, `#families`, `#adult` and `#schoolwide` st
 - `assets/app.js`: pages, moment pickers, library, MTSS guide
 - `data/resources.json`: **the resource list**
 - `assets/grps-logo.png`, `assets/sel-logo.png`, `favicon.png`
+- `assets/photos/`: door photos from the GRPS photo library
 - `archive/`: the previous site (`index-v58.html`) and its catalogs and QA history
 
 ## Adding, changing or removing a resource
@@ -44,9 +45,9 @@ Edit `data/resources.json`. Each resource looks like this:
 - `aud` options: Educator, School Leader, Student Support Staff, Family/Caregiver, Scholar
 - The moment pickers in `assets/app.js` point to resources by exact `name`. If you rename or remove one, update the matching moment too (the browser console warns if a name is missing).
 
-## Adding real GRPS photos to the three doors
+## Door photos
 
-Put three photos in `assets/photos/` and list them in the `PHOTOS` setting near the top of the "Pages" section of `assets/app.js`, for example `educators: 'assets/photos/educators.jpg'`. Until then, each door shows a color panel.
+The three doors use real photos from the GRPS photo library, saved as 1200×600 JPEGs in `assets/photos/` (educators.jpg, families.jpg, scholars.jpg). To swap one, replace the file with a new 1200×600 photo under the same name. To show a color panel instead, set that door to `''` in the `PHOTOS` setting in `assets/app.js`.
 
 ## Updating the site
 
